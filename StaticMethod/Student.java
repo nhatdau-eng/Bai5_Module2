@@ -10,9 +10,9 @@ public class Student {
         name = n ; 
     }
     static void change(){
-        college = " CODEGYM ";
+        college = "CODEGYM";
     }
     void display(){
-        System.out.print( rollno + "" + name + "" + rollno );
+        System.out.print( rollno + " " + name + " " + college);
     }
 }
