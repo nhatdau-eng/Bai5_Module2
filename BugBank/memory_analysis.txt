@@ -1,0 +1,10 @@
+1. Bản chất cốt lõi của 
+- static : biến hoặc phương thức static chỉ được cung cấp phát bộ nhớ đúng một lần duy nhất khi chương trìng nap vào RAM 
+Nó được dùng chung cho tất cả đối tượng được tạo từ lớp đó . bạn thay đổi giá trị của biến static ở đối tượng a thì đối tượng b c d nhìn đối tượng đó ngay lập tức 
+- instance : Mỗi khi bạn dùng new className() một vùng nhớ riêng biệt được cấp phát cho đối tượng đó 
+Dữ liệu instance  là riêng tư độc lập cho từng đối tượng . Đối tượng a thay đổi giá trị đối tượng b không hoàn toàn ảnh hưởng 
+2 khi nào nên dùng 
+-Static : dữ liệu mang tính chất dùng chung , không phụ thuộc vào trạng thái riêng của từng đối tượng 
+3 khi nào dùng instance để bảo vệ dữ liệu 
+- dữ liệu mang tính ca nhân không được công khai mang tính đặc thù \
+Môi trường đa luồng 
